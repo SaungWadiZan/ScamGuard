@@ -1,0 +1,19 @@
+# Virtual environments
+venv/
+.venv/
+lib/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Private datasets
+data/
+
+# Trained model
+models/*.pkl
+
+# Generated files
+knowledge_graph.html
+*.log
+.DS_Store
